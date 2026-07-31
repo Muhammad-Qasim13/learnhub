@@ -1,0 +1,114 @@
+/* ==========================================================================
+   LearnHub Design Tokens
+   ========================================================================== */
+
+:root {
+  /* Brand palette */
+  --lh-primary: #2563eb;
+  --lh-primary-rgb: 37, 99, 235;
+  --lh-primary-dark: #1d4ed8;
+  --lh-primary-light: #60a5fa;
+  --lh-secondary: #7c3aed;
+  --lh-secondary-rgb: 124, 58, 237;
+  --lh-accent: #f59e0b;
+  --lh-accent-rgb: 245, 158, 11;
+
+  --lh-success: #10b981;
+  --lh-danger: #ef4444;
+  --lh-warning: #f59e0b;
+  --lh-info: #0ea5e9;
+
+  /* Surfaces */
+  --lh-bg: #f8fafc;
+  --lh-bg-alt: #eef2ff;
+  --lh-surface: #ffffff;
+  --lh-surface-rgb: 255, 255, 255;
+  --lh-border: #e2e8f0;
+
+  /* Text */
+  --lh-text-dark: #0f172a;
+  --lh-text-light: #64748b;
+  --lh-text-muted: #94a3b8;
+  --lh-text-on-primary: #ffffff;
+
+  /* Gradients */
+  --lh-gradient-primary: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+  --lh-gradient-accent: linear-gradient(135deg, #f59e0b 0%, #fb923c 100%);
+  --lh-gradient-hero: linear-gradient(135deg, #1d4ed8 0%, #7c3aed 55%, #a855f7 100%);
+  --lh-gradient-subtle: linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+
+  /* Shadows */
+  --lh-shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --lh-shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --lh-shadow-lg: 0 20px 40px rgba(15, 23, 42, 0.12);
+  --lh-shadow-glow: 0 8px 30px rgba(37, 99, 235, 0.25);
+
+  /* Radii */
+  --lh-radius-sm: 10px;
+  --lh-radius-md: 16px;
+  --lh-radius-lg: 24px;
+  --lh-radius-pill: 999px;
+
+  /* Glass */
+  --lh-glass-bg: rgba(255, 255, 255, 0.7);
+  --lh-glass-border: rgba(255, 255, 255, 0.5);
+  --lh-glass-blur: blur(16px);
+
+  /* Motion */
+  --lh-transition-fast: 0.18s ease;
+  --lh-transition: 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+  --lh-transition-slow: 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Typography */
+  --lh-font-display: "Sora", "Segoe UI", sans-serif;
+  --lh-font-body: "Inter", "Segoe UI", sans-serif;
+
+  --lh-navbar-height: 76px;
+
+  /* Footer is always a dark section regardless of site theme */
+  --lh-footer-bg: #0f172a;
+
+  /* Force Bootstrap's own color variables to follow our design tokens.
+     Bootstrap ships fixed values (e.g. --bs-body-color: #212529) that never
+     change with our [data-theme] switch. Without this, any element that
+     falls back to a raw Bootstrap default (checkboxes, native <select>,
+     borders, etc.) stays near-black even in dark mode and becomes
+     unreadable against a dark background. Since these all point at our
+     --lh-* tokens, they automatically flip correctly in dark mode too. */
+  --bs-body-bg: var(--lh-bg);
+  --bs-body-color: var(--lh-text-dark);
+  --bs-emphasis-color: var(--lh-text-dark);
+  --bs-heading-color: var(--lh-text-dark);
+  --bs-secondary-color: var(--lh-text-light);
+  --bs-tertiary-color: var(--lh-text-muted);
+  --bs-border-color: var(--lh-border);
+  --bs-border-color-translucent: var(--lh-border);
+  --bs-link-color: var(--lh-primary);
+  --bs-link-hover-color: var(--lh-primary-dark);
+  --bs-secondary-bg: var(--lh-bg-alt);
+  --bs-tertiary-bg: var(--lh-surface);
+  --bs-primary: var(--lh-primary);
+  --bs-primary-rgb: var(--lh-primary-rgb);
+
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --lh-bg: #0b1220;
+  --lh-bg-alt: #0f172a;
+  --lh-surface: #111c30;
+  --lh-surface-rgb: 17, 28, 48;
+  --lh-border: #223049;
+
+  --lh-text-dark: #f1f5f9;
+  --lh-text-light: #b7c3d6;
+  --lh-text-muted: #7d8ba3;
+
+  --lh-glass-bg: rgba(17, 28, 48, 0.65);
+  --lh-glass-border: rgba(255, 255, 255, 0.08);
+
+  --lh-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --lh-shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --lh-shadow-lg: 0 20px 45px rgba(0, 0, 0, 0.45);
+}
